@@ -1,0 +1,4 @@
+spotipy
+mfrc522
+RPi.GPIO
+python-dotenv
